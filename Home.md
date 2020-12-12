@@ -1,8 +1,5 @@
 Welcome to the StorageTech wiki!
 
-you can find mod update temporarily by the link below:  
-https://drive.google.com/drive/folders/1HeGLzDuPxXtwfjhiUaj0mTuvSKmu4RWc?usp=sharing
-
 **Versions:**
 | Minecraft   | Last Mod Version | Version Type | Supported Language |For Refined Storage |        For JEI        |    For Mekanism    |
 | :---:       |       :---:      |    :---:     |        :---:       |        :---:       |         :---:         |        :---:       | 
